@@ -1,26 +1,50 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f7f4eb;
+  --foreground: #2b2825;
+
+  --primary: #8c532b;
+  --primary-hover: #6a3c1d;
+
+  --muted: #efeae0;
+  --muted-foreground: #736e65;
+
+  --border: #e3dccf;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-border: var(--border);
+
+  --font-serif: var(--font-libertinus-serif);
+  --font-sans: var(--font-roboto);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #1c1a18;
+    --foreground: #efeae0;
+
+    --primary: #d99b6a;
+    --primary-hover: #ebb891;
+
+    --muted: #282523;
+    --muted-foreground: #a39c91;
+
+    --border: #383431;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
 }
