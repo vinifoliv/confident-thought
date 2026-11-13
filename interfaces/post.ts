@@ -3,6 +3,7 @@ export interface Post {
   title: string;
   date: string;
   description: string;
+  readingTime: number;
   content: string;
 }
 
@@ -11,4 +12,5 @@ export interface PostHeader {
   title: string;
   date: string;
   description: string;
+  readingTime: number;
 }

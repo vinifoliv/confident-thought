@@ -7,14 +7,22 @@ interface SearchInputProps {
 
 export function SearchInput({ value, onChange }: SearchInputProps) {
   return (
-    <div className="max-w-[65ch] w-full relative">
-      <Search className="w-5 h-5 absolute top-1/2 -translate-y-1/2 left-3 pointer-events-none" />
+    <div className="relative w-full sm:max-w-sm">
+      <label htmlFor="buscar-artigo" className="sr-only">
+        Buscar artigo
+      </label>
+      <Search
+        className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-muted-foreground"
+        strokeWidth={1.75}
+        aria-hidden
+      />
       <input
-        className="w-full rounded border-border border-2 pl-10 pr-5 py-2 font-sans text-sm focus:outline-none"
-        type="text"
-        placeholder="Buscar artigo..."
+        id="buscar-artigo"
+        className="h-11 w-full rounded-full border border-border bg-card pl-11 pr-5 font-sans text-sm text-foreground outline-none transition placeholder:text-muted-foreground/70 focus:border-primary/50 focus:ring-4 focus:ring-primary/10"
+        type="search"
+        placeholder="Buscar um escrito..."
         value={value}
-        onChange={(e) => onChange(e.target.value)}
+        onChange={(event) => onChange(event.target.value)}
       />
     </div>
   );
